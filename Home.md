@@ -4,7 +4,7 @@ Timecraft is developed to be this "central place" where you go when you want to 
 
 So here are the types of tools we integrate with:
 
-- **Sources**: to use as a source of tasks, this could be pretty much anything, from emails to github
+- [Sources](./sources): to use as a source of tasks, this could be pretty much anything, from emails to github
 - **Task managers**: to control the tasks as a whole, here you want to use a more to-do centric and simple tool
 - **Calendars**: to plan your events and their duration
 - **Time trackers**: to track your time on the events
