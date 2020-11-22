@@ -5,7 +5,7 @@ Here is a list of the task managers we plan to support:
 - Apple Reminders
 - Microsoft To-Do's
 - Things
-- [Todoist](./todoist-task-manager)
+- [Todoist](./todoist-(task-manager))
 
 The idea on timecraft is that we are only a midway integrator for the tools, so we do not persist any task information besides the id. Instead, we delegate this responsibility to the task manager, and only save the link between the task and its origin.
 
