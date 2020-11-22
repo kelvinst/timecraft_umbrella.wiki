@@ -1,3 +1,3 @@
 - [Home](./home)
   - [Sources](./sources)
-  - [Task Managers](./task_managers)
+  - [Task Managers](./task-managers)
